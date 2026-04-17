@@ -1,0 +1,15 @@
+# JMeter output files
+*.csv
+*.jtl
+*.log
+html-report/
+html-report-cli/
+results/
+
+# JMeter temp files
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+'
